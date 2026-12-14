@@ -27,6 +27,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello! I am a cybersecurity enthusiast with a passion for cybersecurity and vulnerability research.Currently, I am studying AI for Security, specializing in Agent Security.
+Hello！My research interests lie primarily in **AI Security & Safety**, with a particular focus on **LLM and Agent Security**, including adversarial attacks, defense mechanisms, and secure agent execution. I am also interested in **Embodied AI Security**, with the long-term goal of developing secure and trustworthy intelligent systems that operate in both digital and physical environments.
 
-I enjoy thinking about security issues, participating in CTF competitions, and exploring open-source projects.In my spare time, I contribute to open-source software and experiment with new technologies.
+Beyond research, I enjoy exploring open-source projects, participating in CTF competitions, and experimenting with emerging technologies.
